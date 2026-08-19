@@ -1,0 +1,23 @@
+{
+  "dataset_id": "urban-air-quality",
+  "title": "OpenAQ Urban Air Quality Observations",
+  "description": "Hourly urban air quality measurements downloaded from the public OpenAQ data archive.",
+  "version": "1.0.0",
+  "created": "2026-06-24",
+  "license": "OpenAQ public data; subject to OpenAQ Terms of Use and upstream provider terms",
+  "publisher": "Student FAIR Mini Repository",
+  "keywords": ["OpenAQ", "air quality", "urban", "pollution", "FAIR data"],
+  "raw_file": "data/raw/openaq_location_2178_20220503.csv",
+  "processed_file": "data/processed/urban-air-quality/1.0.0/observations.parquet",
+  "provenance": {
+    "source": "OpenAQ Open Data on AWS archive",
+    "source_url": "s3://openaq-data-archive/records/csv.gz/locationid=2178/year=2022/month=05/location-2178-20220503.csv.gz",
+    "download_url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=2178/year=2022/month=05/location-2178-20220503.csv.gz",
+    "location_id": 2178,
+    "location_name": "Del Norte-2178",
+    "city": "Albuquerque",
+    "country": "United States",
+    "collection_method": "OpenAQ archive CSV downloaded from the public S3 bucket and decompressed locally",
+    "processing": "CSV parsed with Pandas, normalized to repository schema, validated against schema.yaml, and exported as Parquet"
+  }
+}

@@ -1,0 +1,66 @@
+dataset_id: urban-air-quality
+version: 1.0.0
+primary_key:
+  - station_id
+  - timestamp
+  - pollutant
+columns:
+  station_id:
+    type: string
+    required: true
+    description: Stable monitoring station identifier.
+  station_name:
+    type: string
+    required: true
+    description: Human-readable station name.
+  city:
+    type: string
+    required: true
+    description: City where the station is located.
+  country:
+    type: string
+    required: true
+    description: Country where the station is located.
+  latitude:
+    type: float
+    required: true
+    min: -90
+    max: 90
+    description: Station latitude in WGS84.
+  longitude:
+    type: float
+    required: true
+    min: -180
+    max: 180
+    description: Station longitude in WGS84.
+  timestamp:
+    type: datetime
+    required: true
+    description: UTC timestamp of the observation.
+  pollutant:
+    type: category
+    required: true
+    allowed_values: ["PM2.5", "PM10", "NO2", "O3", "SO2", "CO"]
+    description: Pollutant code.
+  value:
+    type: float
+    required: true
+    min: 0
+    description: Measured pollutant concentration.
+  unit:
+    type: string
+    required: true
+    description: Measurement unit.
+  quality_flag:
+    type: category
+    required: true
+    allowed_values: ["valid", "suspect", "invalid"]
+    description: Data quality status assigned during ingestion.
+  source:
+    type: string
+    required: true
+    description: Provenance label for the observation.
+  source_url:
+    type: string
+    required: false
+    description: URL or archive path for the OpenAQ source file.
