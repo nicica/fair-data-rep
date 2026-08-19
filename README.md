@@ -86,9 +86,6 @@ http://127.0.0.1:8000/query?dataset_id=urban-air-quality&version=1.0.0&pollutant
 ```
 
 
-## Critical Design Decisions
-
-See [docs/design_decisions.md](docs/design_decisions.md).
 
 ## Running Tests
 
